@@ -1,6 +1,7 @@
-theme = "beautifulhugo"
+theme = "cstate"
 relativeURLs = true
-baseURL = "/"
+buildFuture = true
+baseURL = "https://status.theblower.au/"
 title = "System Status"
 author = "The Blower Admins"
 copyright = ""
@@ -8,6 +9,19 @@ languageCode = "en"
 DefaultContentLanguage = "en"
 enableInlineShortcodes = true
 ignoreLogs = ['warning-goldmark-raw-html']
+
+[params]
+  monitorBot = false
+  dateFormat = "January 2, 2006 at 3:04 PM"
+  shortDateFormat = "15:04 — Jan 2"
+  useRelativeTime = true
+  disableDarkMode = true
+  description = "Monitoring and updates"
+  brand = "#0a0c0f"
+  ok = "#008000"
+  disrupted = "#cc4400"
+  down = "#e60000"
+  notice = "#24478f"
 
 [pagination]
   paperSize = 3
