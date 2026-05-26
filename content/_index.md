@@ -1,3 +1,0 @@
-+++
-author = "The Blower Admins"
-+++
