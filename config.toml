@@ -1,9 +1,9 @@
 theme = "beautifulhugo"
 relativeURLs = true
 baseURL = "/"
-title = "Hugo Themes"
-author = "Steve Francia"
-copyright = "Copyright © 2008–2019, Steve Francia and the Hugo Authors; all rights reserved."
+title = "System Status"
+author = "The Blower Admins"
+copyright = ""
 languageCode = "en"
 DefaultContentLanguage = "en"
 enableInlineShortcodes = true
